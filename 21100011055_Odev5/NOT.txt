@@ -1,0 +1,9 @@
+python 21100011055_Server.py
+
+python 21100011055_Client.py doktor tcp
+python 21100011055_Client.py doktor udp --> TCP ye otomatik aktarım yapar
+
+python 21100011055_Client.py hasta tcp
+python 21100011055_Client.py hasta udp
+
+- İlk eklenen 3 hasta randevulu hastaymış gibi 2 doktora rastgele ekleniyor. Daha sonradan eklenen hastalar randevusuz hasta olduğu için herhangi bir doktorun randevulu hastalarının bitmesini bekliyorlar. Başka bir doktorun daha randevulu hastaları biterse, randevusuz hastalardan sırayla alım yapıyorlar.
